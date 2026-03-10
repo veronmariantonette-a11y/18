@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Veron Mari-Antonette Turns 18</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Playfair Display',serif;
+background:#faf6f7;
+color:#4a1026;
+scroll-behavior:smooth;
+}
+
+/* INTRO */
+
+#intro{
+height:100vh;
+background:#5a0f2e;
+color:white;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+#enterBtn{
+margin-top:20px;
+padding:15px 40px;
+background:#d4af37;
+border:none;
+border-radius:30px;
+font-weight:bold;
+cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(70,0,20,0.65), rgba(70,0,20,0.65)),
+url("https://images.unsplash.com/photo-1518895949257-7621c3c786d7");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.hero-card{
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(6px);
+border:2px solid #d4af37;
+padding:60px 80px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 0 40px rgba(212,175,55,0.4);
+}
+
+.hero-card h1{
+font-family:'Pinyon Script',cursive;
+font-size:80px;
+color:white;
+margin:0;
+}
+
+.hero-card h2{
+color:#d4af37;
+letter-spacing:6px;
+}
+
+.date{
+color:white;
+font-size:20px;
+}
+
+#countdown{
+color:#d4af37;
+margin-top:10px;
+font-size:22px;
+}
+
+/* NAV */
+
+nav{
+background:#5a0f2e;
+padding:15px;
+text-align:center;
+position:sticky;
+top:0;
+z-index:10;
+}
+
+nav button{
+background:#d4af37;
+border:none;
+padding:10px 18px;
+margin:5px;
+border-radius:20px;
+cursor:pointer;
+font-weight:bold;
+}
+
+/* SECTIONS */
+
+section{
+padding:70px 20px;
+text-align:center;
+}
+
+h2{
+font-size:36px;
+margin-bottom:20px;
+}
+
+/* LUXURY CARDS FOR DEBUT SECTIONS */
+
+.card-luxury{
+max-width:900px;
+margin:auto;
+background:linear-gradient(135deg,#5a0f2e,#7b1c3b);
+padding:30px;
+border-radius:15px;
+border:2px solid #d4af37;
+color:white;
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+margin-bottom:40px;
+transition:0.3s;
+}
+
+.card-luxury:hover{
+transform:translateY(-5px);
+box-shadow:0 15px 40px rgba(212,175,55,0.5);
+}
+
+.card-luxury h3{
+color:#ffd700;
+margin-bottom:20px;
+}
+
+/* LIST */
+
+ol{
+text-align:left;
+columns:1;
+}
+
+/* GALLERY */
+
+.gallery img{
+width:250px;
+margin:10px;
+border-radius:10px;
+}
+
+/* PETALS */
+
+.petal{
+position:fixed;
+top:-20px;
+font-size:24px;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+to{transform:translateY(110vh);}
+}
+
+footer{
+background:#5a0f2e;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+/* BUTTONS IN CARDS (optional) */
+.card-luxury button{
+background:#d4af37;
+border:none;
+padding:10px 20px;
+border-radius:20px;
+cursor:pointer;
+color:#5a0f2e;
+font-weight:bold;
+margin-top:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- INTRO -->
+
+<div id="intro">
+
+<h1 style="font-family:Pinyon Script;font-size:60px;">You're Invited</h1>
+<p>to celebrate the debut of</p>
+<h2>Veron Mari-Antonette</h2>
+
+<button id="enterBtn">Enter Invitation</button>
+
+</div>
+
+<!-- HERO -->
+
+<header class="hero">
+
+<div class="hero-card">
+
+<h1>Veron Mari-Antonette</h1>
+<h2>Turns Eighteen</h2>
+
+<p class="date">March 14, 2026 • 3:00 PM</p>
+
+<div id="countdown"></div>
+
+</div>
+
+</header>
+
+<!-- NAV -->
+
+<nav>
+
+<button onclick="go('about')">About</button>
+<button onclick="go('program')">Program</button>
+<button onclick="go('color palette')">Color Palette</button>
+<button onclick="go('debut')">Debut</button>
+<button onclick="go('gallery')">Gallery</button>
+<button onclick="go('venue')">Venue</button>
+<button onclick="go('rsvp')">RSVP</button>
+
+</nav>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2>The Celebration</h2>
+
+<div class="card-luxury">
+Join us for a magical evening as Veron Mari-Antonette celebrates her 18th birthday surrounded by family and friends.
+</div>
+
+</section>
+
+<!-- PROGRAM -->
+
+<section id="program">
+
+<h2>Program</h2>
+
+<div class="card-luxury">
+
+Grand Entrance of the Debutant<br>
+Singing of Happy Birthday Song<br>
+Opening Prayer<br>
+Welcome Remarks<br>
+Games<br>
+Dinner<br>
+18 Treasures<br>
+18 Candles<br>
+18 Letters<br>
+18 Shots<br>
+18 Roses<br>
+Party<br>
+
+</div>
+
+</section>
+
+<!-- DEBUT TRADITIONS -->
+
+<section id="debut">
+
+<h2>Debut Participants</h2>
+
+<div class="card-luxury">
+
+<h3>🎁 18 Treasures</h3>
+<ol>
+<li>Keira May Gallegos</li>
+<li>Kytrebil Badillos</li>
+<li>Gelian Mojo</li>
+<li>Ate Samantha Espenida</li>
+<li>Tita Anet Balane</li>
+<li>Tita Len Victoria</li>
+<li>Ninang Cristina Ebones</li>
+<li>Ninang Icel Valeros</li>
+<li>Tita Precy Garcia</li>
+<li>Ninang Glenda Sarical</li>
+<li>Tita Letty Requerque</li>
+<li>Lola Nilds Laborte</li>
+<li>Ninang Lea Encinas</li>
+<li>Ma’am Volet Robles</li>
+<li>Ma’am Fe Nava</li>
+<li>Ma’am Maribel Calnea</li>
+<li>Ninang Melody Rait</li>
+<li>Ninang Clarita Abihay</li>
+</ol>
+
+
+<h3>🕯 18 Candles</h3>
+<ol>
+<li>Ariani Lanz Gutierrez</li>
+<li>Jerlindt Resti Gutierrez</li>
+<li>Marie Lirra Mae Cayao</li>
+<li>Cyrille Ann Magana</li>
+<li>Abegail Regonaos</li>
+<li>Jia Kiele Arandia</li>
+<li>Claudine Remoroza</li>
+<li>Ate Elline Mitzi Garcia</li>
+<li>Ate Ella Marie Garcia</li>
+<li>Ma. Luisa Bertillo</li>
+<li>Narah Antoni Ahmad</li>
+<li>Ella Angeline Adante</li>
+<li>Nicole Serrano</li>
+<li>Hannah Serrano</li>
+<li>Ate Asheley Victoria</li>
+<li>Angel Shane Cabunias</li>
+<li>Darian Elijah Babor</li>
+<li>Sofia Alison Simbahon</li>
+</ol>
+
+<h3>💌 18 Letters</h3>
+<ol>
+<li>Ariz Jane Kuniyoshi</li>
+<li>Franchesca Lou Soriquez</li>
+<li>Rheanne Antoinette Eusebio</li>
+<li>Phianne Hailey Vargas</li>
+<li>Mary Ryzel Brabante</li>
+<li>Jeyros Sumperos</li>
+<li>John Benedict Alfonso</li>
+<li>Nikka Mae Sabando</li>
+<li>Jeszel Codorniz</li>
+<li>Daryn Kate Garcia</li>
+<li>Kristine Zenarosa</li>
+<li>Yasmin Anne Kapalungan</li>
+<li>Eyisha Gamiel Balmaceda</li>
+<li>Nica Jhane Clacio</li>
+<li>Ate Laurie Jane Antiporda</li>
+<li>Ate Samara Antonia Ubana</li>
+<li>Reanna Angelica Icayan</li>
+<li>Ate Lorbie Gwen Coralde</li>
+</ol>
+
+<h3>🥂 18 Shots</h3>
+<ol>
+<li>Simone Agustine Simbahon</li>
+<li>Harry Ian Peñaflor</li>
+<li>Russel Jin Aiken Baylon</li>
+<li>Sir Ramz Jamito</li>
+<li>Ariz Jane Kuniyoshi</li>
+<li>Franchesca Lou Soriquez</li>
+<li>Cyrille Ann Magana</li>
+<li>Mary Ryzel Brabante</li>
+<li>Jeyros Sumperos</li>
+<li>John Benedict Alfonso</li>
+<li>Nikka Mae Sabando</li>
+<li>Jeszel Codorniz</li>
+<li>Luigi Gallora</li>
+<li>Keira May Gallegos</li>
+<li>Angel Shane Cabunias</li>
+<li>Kytrebil Badillos</li>
+<li>Kyle Czeadrix Matias</li>
+<li>Luis Andrei Gloriane</li>
+</ol>
+
+<h3>🌹 18 Roses</h3>
+<ol>
+<li>Lolo Tony Gutierrez</li>
+<li>Tito Arlan Gutierrez</li>
+<li>Zeth Arlan Gutierrez</li>
+<li>Tito Tony Gutierrez</li>
+<li>Tito Vincent Rama</li>
+<li>Vincent Rhey Rama</li>
+<li>Tito Bobby Sayno</li>
+<li>Kuya Robert Sayno</li>
+<li>Rob Aizel Ojo</li>
+<li>Alonso Aguirre</li>
+<li>Niño Yvan Victoria</li>
+<li>Sir Ramz Jamito</li>
+<li>Art Dyllan Cuares</li>
+<li>Russel Jin Aiken Baylon</li>
+<li>Harry Ian Peñaflor</li>
+<li>Simone Agustine Simbahon</li>
+<li>Kuya Francis Valeros</li>
+<li>Tatay Marlon Gache</li>
+</ol>
+
+</div>
+
+</section>
+
+<!-- COLOR PALETTE -->
+
+<section id="color palette">
+
+<h2>Color Palette</h2>
+
+<div class="card-luxury">
+
+<div style="display:flex; justify-content:center; gap:20px; flex-wrap:wrap;">
+
+  <div style="background:#f5e0b5; width:80px; height:80px; border-radius:10px;"></div>
+  <div style="background:#f5e2d9; width:80px; height:80px; border-radius:10px;"></div>
+  <div style="background:#b46e78; width:80px; height:80px; border-radius:10px;"></div>
+  <div style="background:#f7e7ce; width:80px; height:80px; border-radius:10px; border:1px solid #ccc;"></div>
+  <div style="background:#b6d1e5; width:80px; height:80px; border-radius:10px;"></div>
+  <div style="background:#d1d1fe; width:80px; height:80px; border-radius:10px; border:1px solid #ccc;"></div>
+
+</div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section id="gallery">
+
+<h2>Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://imgur.com/oEbHCEP.jpg">
+<img src="https://imgur.com/X2tEfqM.jpg">
+<img src="https://imgur.com/1bHmpkZ.jpg">
+
+</div>
+
+</section>
+
+<!-- VENUE -->
+
+<section id="venue">
+
+<h2>Venue</h2>
+
+<div class="card-luxury">
+
+Bagasbas Lighthouse Hotel & Resort<br>
+Daet, Camarines Norte
+
+<br><br>
+
+<a href="https://maps.app.goo.gl/u79LcTuksGh52NrD6" target="_blank">
+  <button>Open Map</button>
+</a>
+
+</div>
+
+</section>
+
+<!-- RSVP -->
+
+<div class="card-luxury">
+
+<form action="mailto:veronmariantonette@gmail.com" method="post" enctype="text/plain">
+  <input placeholder="Your Name" name="name" required><br><br>
+  <input placeholder="Email" name="email" type="email" required><br><br>
+  
+  <select name="attendance" required>
+    <option value="">Will you attend?</option>
+    <option value="Yes">Yes</option>
+    <option value="No">No</option>
+  </select><br><br>
+  
+  <button type="submit">Submit</button>
+</form>
+
+</div>
+
+<footer>
+
+Veron Mari-Antonette Turns 18 • 2026
+
+</footer>
+
+<script>
+
+document.getElementById("enterBtn").onclick=function(){
+document.getElementById("intro").style.display="none";
+}
+
+function go(id){
+document.getElementById(id).scrollIntoView({behavior:'smooth'});
+}
+
+const eventDate = new Date("March 14, 2026 15:00:00").getTime();
+
+setInterval(function(){
+
+const now = new Date().getTime();
+const distance = eventDate - now;
+
+const d = Math.floor(distance/(1000*60*60*24));
+const h = Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+const m = Math.floor((distance%(1000*60*60))/(1000*60));
+
+document.getElementById("countdown").innerHTML =
+d+" days "+h+" hours "+m+" minutes";
+
+},1000);
+
+setInterval(()=>{
+
+let petal=document.createElement("div");
+petal.className="petal";
+petal.innerHTML="🌹";
+petal.style.left=Math.random()*100+"vw";
+petal.style.animationDuration=(5+Math.random()*5)+"s";
+
+document.body.appendChild(petal);
+
+setTimeout(()=>petal.remove(),10000);
+
+},500);
+
+</script>
+
+</body>
+</html>
